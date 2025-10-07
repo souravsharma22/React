@@ -1,0 +1,12 @@
+.ticket{
+    border: 5px solid rgb(229, 11, 11);
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.number{
+    background-color: goldenrod;
+    color: whitesmoke;
+    font-size: 25px;
+    
+}
